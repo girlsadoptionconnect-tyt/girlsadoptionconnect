@@ -7,18 +7,18 @@ category: Unpacking Our Adoption
 cover: /assets/posts/2026-12-07-we-are-all-jacky-reflections-from-a-chinese-adoptee/cover.png
 
 sources:
-- text: "Antonio, M. J., & Ryerson, J. (2023, August 2). Vincent Chin. National Park Service."
-    url: "https://www.nps.gov/people/vincent-chin.htm"
-- text: "Cohen, M. (2026, December 6). Man Who Suffered Severe Head Injuries in Subway Attack Has Died. The New York Times."
-    url: "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html"
-- text: "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway. (2026, December 5). AP News."
-    url: "https://apnews.com/article/liang-new-york-subway-death-rally-16a45ae71f458404233451efbe35f29b"
-- text: "Lo-Booth, M., & Costigan, A. (2026, February 7). Why Gen Zs on social media are having ‘a very Chinese time in my life.’ ABC News."
-    url: "https://www.abc.net.au/news/2026-02-08/you-met-me-at-a-chinese-time-of-my-life/106303830"
-- text: "National Archives. (2021, September 8). Chinese Exclusion Act (1882)."
-    url: "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
-- text: "Young, J. (2026, December 6). Man Dies After Brooklyn Subway Attack: What We Know."
-    url: "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html?searchResultPosition=2"
+    - text: "Antonio, M. J., & Ryerson, J. (2023, August 2). Vincent Chin. National Park Service."
+        url: "https://www.nps.gov/people/vincent-chin.htm"
+    - text: "Cohen, M. (2026, December 6). Man Who Suffered Severe Head Injuries in Subway Attack Has Died. The New York Times."
+        url: "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html"
+    - text: "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway. (2026, December 5). AP News."
+        url: "https://apnews.com/article/liang-new-york-subway-death-rally-16a45ae71f458404233451efbe35f29b"
+    - text: "Lo-Booth, M., & Costigan, A. (2026, February 7). Why Gen Zs on social media are having ‘a very Chinese time in my life.’ ABC News."
+        url: "https://www.abc.net.au/news/2026-02-08/you-met-me-at-a-chinese-time-of-my-life/106303830"
+    - text: "National Archives. (2021, September 8). Chinese Exclusion Act (1882)."
+        url: "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+    - text: "Young, J. (2026, December 6). Man Dies After Brooklyn Subway Attack: What We Know."
+        url: "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html?searchResultPosition=2"
 
 ---
 On the night before Thanksgiving, Liang Jie Cai (Jacky) finished an 11-hour shift in a restaurant kitchen and got on the northbound D train home. He was 42 years old, a chef who had immigrated from China, a husband, and the father of an 11-year-old son.
