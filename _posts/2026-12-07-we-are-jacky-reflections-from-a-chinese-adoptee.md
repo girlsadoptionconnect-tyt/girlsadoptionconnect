@@ -4,7 +4,7 @@ title: "'We Are Jacky': Reflections from a Chinese adoptee"
 date: 2026-12-06
 author: Téa Tamburo
 category: Unpacking Our Adoption
-cover: /assets/posts/2026-12-07-we-are-all-jacky-reflections-from-a-chinese-adoptee/cover.png
+cover: /assets/posts/2026-12-07-we-are-jacky-reflections-from-a-chinese-adoptee/cover
 sources:
 - text: "Antonio, M. J., & Ryerson, J. (2023, August 2). Vincent Chin. National Park Service."
   url: "https://www.nps.gov/people/vincent-chin.htm"
