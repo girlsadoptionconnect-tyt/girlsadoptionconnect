@@ -1,6 +1,6 @@
 ---
 layout: post
-title: ‘We Are Jacky’: Reflections from a Chinese adoptee
+title: "'We Are Jacky’: Reflections from a Chinese adoptee"
 date: 2026-12-06
 author: Téa Tamburo
 category: Unpacking Our Adoption
