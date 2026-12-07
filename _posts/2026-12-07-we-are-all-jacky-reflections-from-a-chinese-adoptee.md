@@ -6,7 +6,7 @@ author: Téa Tamburo
 category: Unpacking Our Adoption
 cover: /assets/posts/2026-12-07-we-are-all-jacky-reflections-from-a-chinese-adoptee/cover.png
 
-*sources:*
+sources:
 - text: "Antonio, M. J., & Ryerson, J. (2023, August 2). Vincent Chin. National Park Service."
     url: "https://www.nps.gov/people/vincent-chin.htm"
 - text: "Cohen, M. (2026, December 6). Man Who Suffered Severe Head Injuries in Subway Attack Has Died. The New York Times."
